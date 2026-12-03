@@ -19,7 +19,7 @@ interface StoredInquiry extends ContactPayload {
 }
 
 const PORT = process.env.PORT ? Number(process.env.PORT) : 3000;
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = path.resolve(process.cwd(), '.runtime-data');
 const INQUIRIES_FILE = path.resolve(DATA_DIR, 'inquiries.json');
 
 // Simple in-memory rate limit store: ipHash -> timestamps
